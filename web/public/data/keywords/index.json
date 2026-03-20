@@ -1,0 +1,131 @@
+[
+  {
+    "id": "rag",
+    "name": "RAG (Retrieval-Augmented Generation)",
+    "status": "hot",
+    "firstSeen": "2023-01",
+    "timeline": [
+      { "date": "2023-01", "intensity": 2 },
+      { "date": "2023-04", "intensity": 3 },
+      { "date": "2023-07", "intensity": 5 },
+      { "date": "2023-10", "intensity": 7 },
+      { "date": "2024-01", "intensity": 8 },
+      { "date": "2024-04", "intensity": 9 },
+      { "date": "2024-07", "intensity": 9 },
+      { "date": "2024-10", "intensity": 8 },
+      { "date": "2025-01", "intensity": 8 },
+      { "date": "2025-04", "intensity": 9 },
+      { "date": "2025-07", "intensity": 9 },
+      { "date": "2025-10", "intensity": 8 },
+      { "date": "2026-01", "intensity": 8 }
+    ],
+    "relatedTools": ["langchain", "llamaindex", "chroma"],
+    "tags": ["LLM", "검색", "엔터프라이즈"]
+  },
+  {
+    "id": "mcp",
+    "name": "MCP (Model Context Protocol)",
+    "status": "emerging",
+    "firstSeen": "2024-11",
+    "timeline": [
+      { "date": "2024-11", "intensity": 3 },
+      { "date": "2025-01", "intensity": 5 },
+      { "date": "2025-04", "intensity": 7 },
+      { "date": "2025-07", "intensity": 8 },
+      { "date": "2025-10", "intensity": 9 },
+      { "date": "2026-01", "intensity": 9 }
+    ],
+    "relatedTools": [],
+    "tags": ["프로토콜", "에이전트", "표준화"]
+  },
+  {
+    "id": "ai-agent",
+    "name": "AI Agent",
+    "status": "hot",
+    "firstSeen": "2023-06",
+    "timeline": [
+      { "date": "2023-06", "intensity": 3 },
+      { "date": "2023-10", "intensity": 4 },
+      { "date": "2024-01", "intensity": 5 },
+      { "date": "2024-04", "intensity": 6 },
+      { "date": "2024-07", "intensity": 7 },
+      { "date": "2024-10", "intensity": 8 },
+      { "date": "2025-01", "intensity": 9 },
+      { "date": "2025-04", "intensity": 10 },
+      { "date": "2025-07", "intensity": 10 },
+      { "date": "2025-10", "intensity": 10 },
+      { "date": "2026-01", "intensity": 10 }
+    ],
+    "relatedTools": ["autogen", "crewai", "langchain"],
+    "tags": ["에이전트", "자동화", "LLM"]
+  },
+  {
+    "id": "prompt-engineering",
+    "name": "Prompt Engineering",
+    "status": "declining",
+    "firstSeen": "2022-12",
+    "timeline": [
+      { "date": "2022-12", "intensity": 5 },
+      { "date": "2023-03", "intensity": 8 },
+      { "date": "2023-06", "intensity": 10 },
+      { "date": "2023-09", "intensity": 9 },
+      { "date": "2023-12", "intensity": 7 },
+      { "date": "2024-03", "intensity": 6 },
+      { "date": "2024-06", "intensity": 5 },
+      { "date": "2024-09", "intensity": 4 },
+      { "date": "2025-01", "intensity": 3 },
+      { "date": "2025-04", "intensity": 3 },
+      { "date": "2025-07", "intensity": 2 },
+      { "date": "2025-10", "intensity": 2 },
+      { "date": "2026-01", "intensity": 2 }
+    ],
+    "relatedTools": [],
+    "tags": ["LLM", "기법"]
+  },
+  {
+    "id": "local-llm",
+    "name": "Local LLM (Ollama, llama.cpp)",
+    "status": "standard",
+    "firstSeen": "2023-03",
+    "timeline": [
+      { "date": "2023-03", "intensity": 3 },
+      { "date": "2023-06", "intensity": 5 },
+      { "date": "2023-09", "intensity": 6 },
+      { "date": "2023-12", "intensity": 7 },
+      { "date": "2024-03", "intensity": 7 },
+      { "date": "2024-06", "intensity": 7 },
+      { "date": "2024-09", "intensity": 7 },
+      { "date": "2024-12", "intensity": 7 },
+      { "date": "2025-03", "intensity": 7 },
+      { "date": "2025-06", "intensity": 7 },
+      { "date": "2025-09", "intensity": 7 },
+      { "date": "2025-12", "intensity": 6 },
+      { "date": "2026-01", "intensity": 6 }
+    ],
+    "relatedTools": ["ollama", "llama-cpp"],
+    "tags": ["LLM", "오픈소스", "프라이버시"]
+  },
+  {
+    "id": "vector-db",
+    "name": "Vector Database",
+    "status": "standard",
+    "firstSeen": "2023-02",
+    "timeline": [
+      { "date": "2023-02", "intensity": 4 },
+      { "date": "2023-05", "intensity": 7 },
+      { "date": "2023-08", "intensity": 9 },
+      { "date": "2023-11", "intensity": 8 },
+      { "date": "2024-02", "intensity": 7 },
+      { "date": "2024-05", "intensity": 7 },
+      { "date": "2024-08", "intensity": 6 },
+      { "date": "2024-11", "intensity": 6 },
+      { "date": "2025-02", "intensity": 6 },
+      { "date": "2025-05", "intensity": 6 },
+      { "date": "2025-08", "intensity": 6 },
+      { "date": "2025-11", "intensity": 5 },
+      { "date": "2026-01", "intensity": 5 }
+    ],
+    "relatedTools": ["chroma", "pinecone", "weaviate"],
+    "tags": ["인프라", "검색", "임베딩"]
+  }
+]

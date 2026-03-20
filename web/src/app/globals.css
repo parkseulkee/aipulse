@@ -1,0 +1,25 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+:root {
+  --bg: #0a0a0a;
+  --fg: #ededed;
+  --accent: #6366f1;
+  --accent-dim: #4f46e5;
+  --card: #141414;
+  --border: #262626;
+  --muted: #737373;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* Status badge colors */
+.status-emerging { color: #34d399; }
+.status-hot { color: #f97316; }
+.status-standard { color: #60a5fa; }
+.status-declining { color: #a78bfa; }
+.status-dead { color: #6b7280; }

@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Next.js
+web/.next/
+web/out/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data (중간 산출물은 커밋하지 않음)
+data/raw/
+data/classified/
+data/briefings/
+
+# Vault drafts (초안은 커밋하지 않음, published만 커밋)
+vault/drafts/*.md
+
+# Build
+*.tsbuildinfo

@@ -1,0 +1,33 @@
+{
+  "keyword": "rag",
+  "tools": [
+    {
+      "name": "LangChain",
+      "url": "https://langchain.com",
+      "description": "LLM 애플리케이션 구축을 위한 종합 프레임워크",
+      "pros": ["풍부한 생태계와 통합", "다양한 RAG 패턴 지원", "활발한 커뮤니티"],
+      "cons": ["과도한 추상화로 디버깅 어려움", "API 변경 빈번", "러닝 커브"],
+      "bestFor": "다양한 LLM/도구를 조합한 복잡한 파이프라인",
+      "github": "langchain-ai/langchain"
+    },
+    {
+      "name": "LlamaIndex",
+      "url": "https://llamaindex.ai",
+      "description": "데이터 연결에 특화된 RAG 프레임워크",
+      "pros": ["RAG에 최적화된 설계", "다양한 데이터 소스 커넥터", "직관적인 인덱싱 API"],
+      "cons": ["범용성이 LangChain 대비 낮음", "대규모 데이터 처리 시 성능 이슈"],
+      "bestFor": "문서 기반 RAG 시스템을 빠르게 구축할 때",
+      "github": "run-llama/llama_index"
+    },
+    {
+      "name": "Chroma",
+      "url": "https://trychroma.com",
+      "description": "오픈소스 임베딩 데이터베이스",
+      "pros": ["설치와 사용이 매우 간단", "로컬 개발에 최적", "Python/JS 모두 지원"],
+      "cons": ["대규모 프로덕션 환경에선 제한적", "관리형 서비스 미성숙"],
+      "bestFor": "프로토타이핑과 소규모 RAG 시스템",
+      "github": "chroma-core/chroma"
+    }
+  ],
+  "verdict": "빠른 프로토타이핑이라면 LlamaIndex + Chroma 조합을, 복잡한 프로덕션 파이프라인이라면 LangChain을 추천합니다. 규모가 크다면 Pinecone이나 Weaviate 같은 관리형 벡터 DB도 고려하세요."
+}
